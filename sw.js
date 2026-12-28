@@ -1,5 +1,5 @@
 // Change V with every new version (same as VERSION in core.js).
-const V='1.0-test-6',C='pb-'+V,F='pb-fonts';
+const V='1.0-test-7',C='pb-'+V,F='pb-fonts';
 const FILES=['./','style.css','places.js','maps.js','scene.js','core.js','cards.js','more.js','manifest.webmanifest','icons/192.png','icons/180.png'];
 addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('pb-')&&n!=C&&n!=F).map(n=>caches.delete(n)))).then(()=>clients.claim())));

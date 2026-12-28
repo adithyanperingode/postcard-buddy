@@ -1,5 +1,5 @@
 /* Postcard Buddy: helpers, storage and shared pieces. Everything stays in this browser. */
-const VERSION='1.0 test 6';
+const VERSION='1.0 test 7';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
