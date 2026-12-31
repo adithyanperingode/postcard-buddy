@@ -1,7 +1,7 @@
 {
  "name": "Postcard Buddy",
  "short_name": "Postcard Buddy",
- "description": "Track every postcard you send. Treasure every one you receive.",
+ "description": "Your postcard journey lives here. Every card you send, every one you receive, and the friends behind them.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
